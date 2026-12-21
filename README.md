@@ -32,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Hanna1workalet/DSA/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0049-group-anagrams](https://github.com/Hanna1workalet/DSA/tree/master/0049-group-anagrams) |
 | [0058-length-of-last-word](https://github.com/Hanna1workalet/DSA/tree/master/0058-length-of-last-word) |
+| [0242-valid-anagram](https://github.com/Hanna1workalet/DSA/tree/master/0242-valid-anagram) |
 | [0389-find-the-difference](https://github.com/Hanna1workalet/DSA/tree/master/0389-find-the-difference) |
 | [0459-repeated-substring-pattern](https://github.com/Hanna1workalet/DSA/tree/master/0459-repeated-substring-pattern) |
 | [0657-robot-return-to-origin](https://github.com/Hanna1workalet/DSA/tree/master/0657-robot-return-to-origin) |
@@ -49,6 +50,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/Hanna1workalet/DSA/tree/master/0001-two-sum) |
 | [0049-group-anagrams](https://github.com/Hanna1workalet/DSA/tree/master/0049-group-anagrams) |
 | [0169-majority-element](https://github.com/Hanna1workalet/DSA/tree/master/0169-majority-element) |
+| [0242-valid-anagram](https://github.com/Hanna1workalet/DSA/tree/master/0242-valid-anagram) |
 | [0347-top-k-frequent-elements](https://github.com/Hanna1workalet/DSA/tree/master/0347-top-k-frequent-elements) |
 | [0389-find-the-difference](https://github.com/Hanna1workalet/DSA/tree/master/0389-find-the-difference) |
 | [1275-find-winner-on-a-tic-tac-toe-game](https://github.com/Hanna1workalet/DSA/tree/master/1275-find-winner-on-a-tic-tac-toe-game) |
@@ -57,6 +59,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0049-group-anagrams](https://github.com/Hanna1workalet/DSA/tree/master/0049-group-anagrams) |
 | [0169-majority-element](https://github.com/Hanna1workalet/DSA/tree/master/0169-majority-element) |
+| [0242-valid-anagram](https://github.com/Hanna1workalet/DSA/tree/master/0242-valid-anagram) |
 | [0347-top-k-frequent-elements](https://github.com/Hanna1workalet/DSA/tree/master/0347-top-k-frequent-elements) |
 | [0389-find-the-difference](https://github.com/Hanna1workalet/DSA/tree/master/0389-find-the-difference) |
 | [1502-can-make-arithmetic-progression-from-sequence](https://github.com/Hanna1workalet/DSA/tree/master/1502-can-make-arithmetic-progression-from-sequence) |
