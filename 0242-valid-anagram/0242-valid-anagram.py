@@ -2,18 +2,19 @@ class Solution:
     def isAnagram(self, s: str, t: str) -> bool:
         if len(s) != len(t):
             return False
-        myHashT = {}
-        myHashS = {}
+        myHash = {}
         for i in range(len(t)):
-            if t[i] in myHashT:
-                myHashT[t[i]] += 1
+            if t[i] in myHash:
+                myHash[t[i]] += 1
+                if myHash[t[i]] == 0:
+                    del myHash[t[i]]
             else: 
-                myHashT[t[i]] = 1
-            if s[i] in myHashS:
-                myHashS[s[i]] += 1
+                myHash[t[i]] = 1
+            if s[i] in myHash:
+                myHash[s[i]] -= 1
+                if myHash[s[i]] == 0:
+                    del myHash[s[i]]
             else: 
-                myHashS[s[i]] = 1
-        print(myHashS)
-        print(myHashT)
-        return myHashS == myHashT
+                myHash[s[i]] = -1
+        return not myHash 
         
